@@ -1,0 +1,83 @@
+{
+	"firstName": "Aliaksandr",
+	"surName": "Zinchuk",
+	"primaryEducation": {
+		"institution": "BSEU",
+		"specialization": "Economist",
+		"graduationYear": 2002
+	},
+	"additionalEducation": [
+	{
+		"institution": "BelHard",
+		"specialization": "QA engineer",
+		"graduationYear": 2012
+	},
+	{
+		"institution": "IT Academy",
+		"specialization": "Java foundation",
+		"graduationYear": 2022
+	},
+	{
+		"institution": "IT Academy",
+		"specialization": "QA automation engineer (Java)",
+		"graduationYear": 2022
+	}
+	],
+	"cetificates": [
+	{
+		"institution": "BelHard",
+		"specialization": "QA engineer",
+		"year": 2012
+	},
+	{
+		"institution": "ISTQB",
+		"specialization": "ISTQB foundation",
+		"year": 2014
+	},
+	{
+		"institution": "IT Academy",
+		"specialization": "Java foundation",
+		"year": 2022
+	},
+	{
+		"institution": "IT Academy",
+		"specialization": "QA automation engineer (Java)",
+		"year": 2022
+	}
+	],
+	"skills": ["SQL", "HTML+CSS", "Test documentation creation"],
+	"tools": ["Postman", "WebStorm", "Visual Studio", "DevTools"],
+	"programmingLanguages": ["Java", "C#"],
+	"projects": [
+	{
+		"projectName": "LTD “Acantek Solutions”",
+		"description": "Software development and implementation, implementation of projects for large European companies - from business cards to enterprise, CRM applications, software development for companies in the field of logistics, information technology, electronics and pharmaceuticals).",
+		"role": ["QA engineer", "WEB developer"],
+		"responsibilities": ["testing", "developing"]
+	},
+	{
+		"projectName": "PRPUE “StyleSoft”",
+		"description": "Development and implementation of software for the vending business, warehouse accounting and routing of deliveries, CRM, ERP, as well as applications for mobile devices; development of web services; database development and administration.",
+		"role": "QA engineer",
+		"responsibilities": ["testing", "test-cases writing"]
+	},
+	{
+		"projectName": "LTD “Astron LTD”",
+		"description": "Development and implementation of software for for the creation and automatic printing of barcodes and labels, automatic labeling of goods, production and shipment control, software for mobile terminals; Software for retail, control of cash transactions, catering points (restaurants, bars); Software for Self-Checkout System, price-checkers.",
+		"role": "QA engineer",
+		"responsibilities": "testing"
+	}
+	],
+	"workExpirience": ["Acantek Solutions", "StyleSoft", "Astron LTD"],
+	"location": "Minsk, Belarus",
+	"contacts": [
+	{
+		"type": "email",
+		"value": "zinalbo@gmail.com"
+	},
+		{
+		"type": "mobile phone",
+		"value": "+375-29-330-57-42"
+	}
+	]
+}
